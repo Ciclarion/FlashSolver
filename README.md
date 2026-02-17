@@ -55,12 +55,13 @@ browser-agent "https://target.example" --provider ollama --model qwen3:14b-q8_0
 ```
 
 OpenAI:
+GPT4.1 mini recommended
 
 Windows PowerShell:
 
 ```powershell
 $env:OPENAI_API_KEY="sk-..."
-browser-agent "https://target.example" --provider openai --model gpt-4o-mini
+browser-agent "https://target.example" --provider openai --model gpt-4.1-mini
 ```
 
 Debug mode (writes step-level artifacts in `run_debug/`):
